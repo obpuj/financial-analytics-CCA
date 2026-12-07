@@ -1,0 +1,3 @@
+Scenario,Probability of Default (PD),Loss Given Default (LGD),Exposure at Default (EAD),Expected Loss (₹)
+Baseline,0.02,0.45,500000,4500.000000000001
+Stress,0.06,0.45,500000,13500.0

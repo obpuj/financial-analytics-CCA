@@ -1,0 +1,8 @@
+Metric,Value
+Initial rows,5548
+Rows after removing missing essential values,5548
+Rows after invalid price filtering,5548
+Rows after OHLC validation,5548
+Duplicate records removed,0
+Final cleaned rows,5548
+Rows removed overall,0
